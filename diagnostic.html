@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Identifiez les besoins de votre entreprise avec le diagnostic Glad Media.">
+    <title>Diagnostic | Glad Media</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo Glad Media">
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+            <nav class="navbar" id="navbar">
+                <a href="index.html">Accueil</a>
+                <a href="a-propos.html">À propos</a>
+                <a href="services.html">Services</a>
+                <a href="diagnostic.html" class="active">Diagnostic</a>
+                <a href="projets.html">Projets</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="diagnostic-hero">
+            <div class="diagnostic-hero-content">
+                <span class="section-label">FAISONS LE POINT</span>
+                <h1>Quels sont les défis de votre <span>entreprise ?</span></h1>
+                <p>
+                    Chaque entreprise a des besoins particuliers.
+                    Répondez à quelques questions pour nous aider à
+                    comprendre votre situation et à identifier les
+                    solutions adaptées.
+                </p>
+                <a href="#diagnostic-form" class="btn-primary">
+                    Commencer le diagnostic
+                </a>
+            </div>
+
+           
+          <!-- IMAGE DE PRESENTATION DU DIAGNOSTIC -->
+          <div class="diagnostic-hero-image">
+                <img src="images/diagnostic-equipe.png"
+                alt="Équipe Glad Media réalisant un diagnostic numérique">
+           </div>
+        </section>
+
+        <section class="diagnostic-intro">
+            <h2>Pourquoi réaliser un diagnostic ?</h2>
+            <p>
+                Le diagnostic Glad Media permet d'identifier vos difficultés,
+                de mieux comprendre vos objectifs et de vous orienter vers
+                des solutions adaptées à votre activité.
+            </p>
+        </section>
+
+        <section class="diagnostic-form-section" id="diagnostic-form">
+            <div class="diagnostic-form-heading">
+                <span class="section-label">VOTRE SITUATION</span>
+                <h2>Parlons de votre projet</h2>
+                <p>Remplissez les informations ci-dessous.</p>
+            </div>
+
+            <form class="diagnostic-form" action="#" method="post">
+
+                <div class="form-group">
+                    <label for="name">Nom et prénom</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Votre nom complet" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Nom de votre entreprise ou projet</label>
+                    <input type="text" id="company" name="company"
+                        placeholder="Nom de votre entreprise">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="exemple@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="activity">Votre domaine d'activité</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">Choisissez votre domaine</option>
+                        <option>Commerce</option>
+                        <option>Éducation et formation</option>
+                        <option>Services</option>
+                        <option>Art et création</option>
+                        <option>Technologie et numérique</option>
+                        <option>Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Quels sont vos principaux besoins ?</label>
+                    <div class="diagnostic-options">
+                        <label><input type="checkbox" name="needs[]" value="Communication"> Communication</label>
+                        <label><input type="checkbox" name="needs[]" value="Visibilité"> Visibilité</label>
+                        <label><input type="checkbox" name="needs[]" value="Digitalisation"> Digitalisation</label>
+                        <label><input type="checkbox" name="needs[]" value="Compétences"> Développement des compétences</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="challenge">Quelle est votre principale difficulté ?</label>
+                    <textarea id="challenge" name="challenge" rows="5"
+                        placeholder="Décrivez votre difficulté..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="objective">Quel résultat souhaitez-vous obtenir ?</label>
+                    <textarea id="objective" name="objective" rows="4"
+                        placeholder="Expliquez vos objectifs..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Envoyer mon diagnostic
+                </button>
+
+                <p class="form-note">
+                    Vos informations sont destinées à l'étude de votre demande.
+                </p>
+            </form>
+        </section>
+
+        <section class="diagnostic-cta">
+            <h2>Construisons ensemble vos prochaines solutions.</h2>
+            <p>Glad Media transforme vos idées en impact.</p>
+            <a href="contact.html" class="btn-primary">Nous contacter</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Glad Media — Nous transformons vos idées en impact.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
